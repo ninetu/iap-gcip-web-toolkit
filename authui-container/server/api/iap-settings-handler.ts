@@ -184,7 +184,7 @@ export class IapSettingsHandler {
       })
       .then((backendServiceIds) => {
         backendServiceIds.forEach((backendServiceId) =>  {
-          iapResourceIds.push(`compute-europe-west1/services/${backendServiceId}`);
+          iapResourceIds.push(`compute-asia-southeast3/services/${backendServiceId}`);
         });
         return iapResourceIds;
       })
@@ -205,7 +205,7 @@ export class IapSettingsHandler {
         return this.listComputeBackendServiceIdsHandler.send({
           urlParams: {
             projectId,
-            region: 'regions/europe-west1', // FIXME: This is just for testing. Should be dynamic.
+            region: 'regions/asia-southeast3', // FIXME: This is just for testing. Should be dynamic.
           },
         }, DEFAULT_ERROR_COMPUTE_BACKEND_SERIVCE_IDS_LIST);
       })
